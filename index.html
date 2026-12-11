@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071b35"><title>CARTEL | Workforce</title>
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<div id="login" class="login-wrap">
+  <section class="login-card">
+    <div class="brand-mark">C</div><div class="brand-name">CARTEL <span>MULTI-ENGINEERING LTD</span></div>
+    <p class="tagline">Powering Progress with Precision.</p>
+    <h1>Workforce Portal</h1><p class="muted">Sign in to manage attendance and payroll.</p>
+    <form id="loginForm"><label>Username</label><input id="username" autocomplete="username" required placeholder="Enter username">
+    <label>Password</label><input id="password" type="password" autocomplete="current-password" required placeholder="Enter password">
+    <button class="primary full">Sign in <span>→</span></button></form><p id="loginError" class="error"></p>
+    <small>Secure company access · Rwanda</small>
+  </section>
+</div>
+<div id="app" class="hidden">
+<header class="topbar"><div class="brand"><div class="brand-mark small">C</div><div><b>CARTEL</b><small>MULTI-ENGINEERING LTD</small></div></div><div class="top-right"><span id="today"></span><button id="logout" class="ghost">Log out</button></div></header>
+<div class="layout"><aside class="sidebar"><div class="side-user"><div class="avatar" id="avatar">C</div><b id="who">User</b><small id="role"></small></div><nav id="nav"></nav><div class="side-foot">Powering Progress<br>with Precision.</div></aside>
+<main id="main" class="main"></main></div>
+</div>
+<div id="modal" class="modal hidden"></div>
+<script src="app.js"></script>
+</body></html>
